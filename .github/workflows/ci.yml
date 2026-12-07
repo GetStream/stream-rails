@@ -45,7 +45,6 @@ jobs:
         env:
           STREAM_API_KEY: ${{ secrets.STREAM_API_KEY }}
           STREAM_API_SECRET: ${{ secrets.STREAM_API_SECRET }}
-          STREAM_REGION: us-east
         run: |
           bundle exec rake rubocop
           bundle exec rake test
